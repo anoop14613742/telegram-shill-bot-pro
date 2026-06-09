@@ -5,6 +5,10 @@ Campaign communication manager for Telegram communities, launches, and customer 
 [![Latest Release](https://img.shields.io/badge/Version-3.0.0-blue)](https://github.com/anoop14613742/telegram-shill-bot-pro/releases)
 [![License](https://img.shields.io/badge/License-Commercial-red)](./LICENSE)
 
+## Preview
+
+![Telegram Shill Bot PRO campaign preview](./assets/preview.svg)
+
 ## Features
 
 - Campaign scheduling for owned channels, groups, and community workspaces
