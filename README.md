@@ -7,7 +7,7 @@ Campaign communication manager for Telegram communities, launches, and customer 
 
 ## Preview
 
-![Telegram Shill Bot PRO campaign preview](./assets/preview.svg)
+![Telegram Shill Bot PRO software screenshot](./assets/telegram-shill-bot-pro.jpg)
 
 ## Features
 
